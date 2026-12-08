@@ -66,6 +66,8 @@ We will post changes on this page and update the date above.
 
 ## Contact
 
+Data controller: Ismail ASLAN
+
 <ismail.sln95@gmail.com>
 
 ---
@@ -133,5 +135,7 @@ Yaşadığınız yere göre kişisel verilerinize erişme, onları düzeltme ya 
 Değişiklikleri bu sayfada yayınlar ve yukarıdaki tarihi güncelleriz.
 
 ## İletişim
+
+Veri sorumlusu: Ismail ASLAN
 
 <ismail.sln95@gmail.com>
