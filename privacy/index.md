@@ -6,7 +6,7 @@ title: "Owlrow: Privacy Policy"
 
 Last updated: 8 December 2026 · [Türkçe aşağıda](#turkce)
 
-This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for Android and iOS, published by **Ismail ASLAN** ("we").
+This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for Android and iOS, published by **Mia Games** ("we").
 
 ## What stays on your device
 
@@ -74,7 +74,7 @@ We will post changes on this page and update the date above.
 
 Son güncelleme: 8 Aralık 2026
 
-Bu politika, **Ismail ASLAN** ("biz") tarafından yayınlanan Android ve iOS oyunu **Owlrow: Ok Bulmacası** ("oyun") için geçerlidir.
+Bu politika, **Mia Games** ("biz") tarafından yayınlanan Android ve iOS oyunu **Owlrow: Ok Bulmacası** ("oyun") için geçerlidir.
 
 ## Cihazınızda kalanlar
 
