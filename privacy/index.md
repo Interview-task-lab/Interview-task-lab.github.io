@@ -44,6 +44,10 @@ If you sign in, the leaderboards use **Apple Game Center** (iOS) or **Google Pla
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
 
+## Content updates
+
+The game downloads a content file from GitHub Pages to get new level shapes. The request carries no identifier, cookie or personal data; as with any web request, GitHub sees your IP address. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
+
 ## What we do not do
 
 We do not ask for your real name, email address, phone number, contacts, photos or precise location. We do not sell personal data.
@@ -107,6 +111,10 @@ Giriş yaparsanız liderler tablosu **Apple Game Center** (iOS) ya da **Google P
 
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
+
+## İçerik güncellemeleri
+
+Oyun, yeni bölüm şekillerini almak için GitHub Pages üzerindeki bir içerik dosyasını indirir. İstek kimlik, çerez ya da kişisel veri taşımaz; her web isteğinde olduğu gibi GitHub IP adresinizi görür. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
 
 ## Yapmadıklarımız
 
