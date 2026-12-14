@@ -4,7 +4,7 @@ title: "Owlrow: Privacy Policy"
 
 # Owlrow: Privacy Policy
 
-Last updated: 8 December 2026 · [Türkçe aşağıda](#turkce)
+Last updated: 14 December 2026 · [Türkçe aşağıda](#turkce)
 
 This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for Android and iOS, published by **Mia Games** ("we").
 
@@ -46,7 +46,7 @@ If you sign in, the leaderboards use **Apple Game Center** (iOS) or **Google Pla
 
 ## Content updates
 
-The game downloads a content file from GitHub Pages to get new level shapes. The request carries no identifier, cookie or personal data; as with any web request, GitHub sees your IP address. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
+The game downloads content files from GitHub Pages to get new level shapes and game settings. The requests carry no identifier, cookie or personal data; as with any web request, GitHub sees your IP address. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
 
 ## What we do not do
 
@@ -74,7 +74,7 @@ Data controller: Ismail ASLAN
 
 # Owlrow: Gizlilik Politikası {#turkce}
 
-Son güncelleme: 8 Aralık 2026
+Son güncelleme: 14 Aralık 2026
 
 Bu politika, **Mia Games** ("biz") tarafından yayınlanan Android ve iOS oyunu **Owlrow: Ok Bulmacası** ("oyun") için geçerlidir.
 
@@ -116,7 +116,7 @@ Giriş yaparsanız liderler tablosu **Apple Game Center** (iOS) ya da **Google P
 
 ## İçerik güncellemeleri
 
-Oyun, yeni bölüm şekillerini almak için GitHub Pages üzerindeki bir içerik dosyasını indirir. İstek kimlik, çerez ya da kişisel veri taşımaz; her web isteğinde olduğu gibi GitHub IP adresinizi görür. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
+Oyun, yeni bölüm şekillerini ve oyun ayarlarını almak için GitHub Pages üzerindeki içerik dosyalarını indirir. İstekler kimlik, çerez ya da kişisel veri taşımaz; her web isteğinde olduğu gibi GitHub IP adresinizi görür. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
 
 ## Yapmadıklarımız
 
