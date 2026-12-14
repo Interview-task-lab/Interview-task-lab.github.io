@@ -4,7 +4,7 @@ title: "Owlrow: Privacy Policy"
 
 # Owlrow: Privacy Policy
 
-Last updated: 14 December 2026 · [Türkçe aşağıda](#turkce)
+Last updated: 15 December 2026 · [Türkçe aşağıda](#turkce)
 
 This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for Android and iOS, published by **Mia Games** ("we").
 
@@ -41,6 +41,8 @@ If you refuse, you still see ads, but they are not personalised.
 
 If you sign in, the leaderboards use **Apple Game Center** (iOS) or **Google Play Games** (Android). Your scores and your player identifier and display name on that service are sent to Apple or Google and shown to other players according to your settings there. You can play without signing in.
 
+On Android, if you sign in to Google Play Games, the game also stores a random identifier and your daily and weekly score in **Google Firebase** (Cloud Firestore) to give leaderboard rank rewards; no name, email address or device identifier is stored.
+
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
 
@@ -74,7 +76,7 @@ Data controller: Ismail ASLAN
 
 # Owlrow: Gizlilik Politikası {#turkce}
 
-Son güncelleme: 14 Aralık 2026
+Son güncelleme: 15 Aralık 2026
 
 Bu politika, **Mia Games** ("biz") tarafından yayınlanan Android ve iOS oyunu **Owlrow: Ok Bulmacası** ("oyun") için geçerlidir.
 
@@ -110,6 +112,8 @@ Reddederseniz yine reklam görürsünüz, ama kişiselleştirilmez.
 ## Liderler tablosu
 
 Giriş yaparsanız liderler tablosu **Apple Game Center** (iOS) ya da **Google Play Games** (Android) kullanır. Puanlarınız ile o hizmetteki oyuncu kimliğiniz ve görünen adınız Apple'a ya da Google'a gönderilir ve oradaki ayarlarınıza göre diğer oyunculara gösterilir. Giriş yapmadan da oynayabilirsiniz.
+
+Android'de Google Play Games'e giriş yaparsanız oyun, liderlik sırası ödüllerini verebilmek için ayrıca rastgele bir kimliği ve günlük ile haftalık puanınızı **Google Firebase**'de (Cloud Firestore) saklar; ad, e-posta adresi ya da cihaz kimliği saklanmaz.
 
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
