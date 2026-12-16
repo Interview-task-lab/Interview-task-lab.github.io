@@ -4,7 +4,7 @@ title: "Owlrow: Privacy Policy"
 
 # Owlrow: Privacy Policy
 
-Last updated: 15 December 2026 · [Türkçe aşağıda](#turkce)
+Last updated: 16 December 2026 · [Türkçe aşağıda](#turkce)
 
 This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for Android and iOS, published by **Mia Games** ("we").
 
@@ -41,10 +41,14 @@ If you refuse, you still see ads, but they are not personalised.
 
 If you sign in, the leaderboards use **Apple Game Center** (iOS) or **Google Play Games** (Android). Your scores and your player identifier and display name on that service are sent to Apple or Google and shown to other players according to your settings there. You can play without signing in.
 
-On Android, if you sign in to Google Play Games, the game also stores a random identifier and your daily and weekly score in **Google Firebase** (Cloud Firestore) to give leaderboard rank rewards; no name, email address or device identifier is stored.
+If you sign in (Apple Game Center on iOS, Google Play Games on Android), the game also stores a random identifier and your scores in **Google Firebase** (Cloud Firestore) to rank players and give rank rewards: your daily puzzle score, and on Android also your daily and weekly score. Other players see you in that list only under a generated name such as "Archer 4821"; no name, email address or device identifier is stored.
 
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
+
+## Crash reports
+
+If the game crashes, it sends a crash report to **Google Firebase Crashlytics** so that we can fix the problem. The report contains the error and where it happened in the game, the device model, operating system version, app version, free memory and storage, the time, the level being played and the game language, and a random installation identifier. It does not contain your name or advertising identifier. Google: <https://firebase.google.com/support/privacy>
 
 ## Content updates
 
@@ -76,7 +80,7 @@ Data controller: Ismail ASLAN
 
 # Owlrow: Gizlilik Politikası {#turkce}
 
-Son güncelleme: 15 Aralık 2026
+Son güncelleme: 16 Aralık 2026
 
 Bu politika, **Mia Games** ("biz") tarafından yayınlanan Android ve iOS oyunu **Owlrow: Ok Bulmacası** ("oyun") için geçerlidir.
 
@@ -113,10 +117,14 @@ Reddederseniz yine reklam görürsünüz, ama kişiselleştirilmez.
 
 Giriş yaparsanız liderler tablosu **Apple Game Center** (iOS) ya da **Google Play Games** (Android) kullanır. Puanlarınız ile o hizmetteki oyuncu kimliğiniz ve görünen adınız Apple'a ya da Google'a gönderilir ve oradaki ayarlarınıza göre diğer oyunculara gösterilir. Giriş yapmadan da oynayabilirsiniz.
 
-Android'de Google Play Games'e giriş yaparsanız oyun, liderlik sırası ödüllerini verebilmek için ayrıca rastgele bir kimliği ve günlük ile haftalık puanınızı **Google Firebase**'de (Cloud Firestore) saklar; ad, e-posta adresi ya da cihaz kimliği saklanmaz.
+Giriş yaparsanız (iOS'ta Apple Game Center, Android'de Google Play Games) oyun, oyuncuları sıralamak ve sıra ödüllerini verebilmek için ayrıca rastgele bir kimliği ve puanlarınızı **Google Firebase**'de (Cloud Firestore) saklar: günlük bulmaca puanınız, Android'de ayrıca günlük ve haftalık puanınız. Diğer oyuncular sizi bu listede yalnızca "Okçu 4821" gibi üretilmiş bir adla görür; ad, e-posta adresi ya da cihaz kimliği saklanmaz.
 
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
+
+## Çökme raporları
+
+Oyun çökerse, sorunu düzeltebilmemiz için **Google Firebase Crashlytics**'e bir çökme raporu gönderir. Raporda hata ve oyunda nerede olduğu, cihaz modeli, işletim sistemi sürümü, uygulama sürümü, boş bellek ve depolama alanı, zaman, oynanan bölüm ve oyun dili ile rastgele bir kurulum kimliği bulunur. Adınızı ya da reklam kimliğinizi içermez. Google: <https://firebase.google.com/support/privacy>
 
 ## İçerik güncellemeleri
 
