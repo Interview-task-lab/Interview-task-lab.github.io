@@ -4,7 +4,7 @@ title: "Owlrow: Privacy Policy"
 
 # Owlrow: Privacy Policy
 
-Last updated: 16 December 2026 · [Türkçe aşağıda](#turkce)
+Last updated: 17 December 2026 · [Türkçe aşağıda](#turkce)
 
 This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for Android and iOS, published by **Mia Games** ("we").
 
@@ -13,7 +13,7 @@ This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for And
 The game stores the following only on your device. We do not receive it and we run no server of our own:
 
 - the player name you type (optional),
-- your progress, scores, lives, rewards, daily puzzle results and streak,
+- your progress, scores, lives, rewards, daily puzzle results and streak, and your purchase history (only a count and the purchased items, not payment details; payments are handled by Apple or Google),
 - your settings (sound, vibration, language).
 
 Deleting the game deletes this data.
@@ -41,7 +41,7 @@ If you refuse, you still see ads, but they are not personalised.
 
 If you sign in, the leaderboards use **Apple Game Center** (iOS) or **Google Play Games** (Android). Your scores and your player identifier and display name on that service are sent to Apple or Google and shown to other players according to your settings there. You can play without signing in.
 
-If you sign in (Apple Game Center on iOS, Google Play Games on Android), the game also stores a random identifier and your scores in **Google Firebase** (Cloud Firestore) to rank players and give rank rewards: your daily puzzle score, and on Android also your daily and weekly score. Other players see you in that list only under a generated name such as "Archer 4821"; no name, email address or device identifier is stored.
+If you sign in (Apple Game Center on iOS, Google Play Games on Android), the game also stores a random identifier and your scores in **Google Firebase** (Cloud Firestore) to rank players and give rank rewards: your daily puzzle score, and on Android also your daily and weekly score. If you sign in, the number of your purchases (a single count, no item or payment details) is also stored there under a key derived from your Game Center / Play Games account identifier (a one-way hash; the identifier itself is not stored). Other players see you in that list only under a generated name such as "Archer 4821"; no name, email address or device identifier is stored.
 
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
@@ -80,7 +80,7 @@ Data controller: Ismail ASLAN
 
 # Owlrow: Gizlilik Politikası {#turkce}
 
-Son güncelleme: 16 Aralık 2026
+Son güncelleme: 17 Aralık 2026
 
 Bu politika, **Mia Games** ("biz") tarafından yayınlanan Android ve iOS oyunu **Owlrow: Ok Bulmacası** ("oyun") için geçerlidir.
 
@@ -89,7 +89,7 @@ Bu politika, **Mia Games** ("biz") tarafından yayınlanan Android ve iOS oyunu 
 Oyun aşağıdakileri yalnızca cihazınızda saklar. Bu veriler bize ulaşmaz; kendimize ait bir sunucumuz yoktur:
 
 - yazdığınız oyuncu adı (isteğe bağlı),
-- ilerlemeniz, puanlarınız, canlarınız, ödülleriniz, günlük bulmaca sonuçlarınız ve seriniz,
+- ilerlemeniz, puanlarınız, canlarınız, ödülleriniz, günlük bulmaca sonuçlarınız, seriniz ve satın alma geçmişiniz (yalnız sayı ve satın alınan ürünler; ödeme bilgisi değil, ödemeyi Apple ya da Google alır),
 - ayarlarınız (ses, titreşim, dil).
 
 Oyunu silmek bu verileri siler.
@@ -117,7 +117,7 @@ Reddederseniz yine reklam görürsünüz, ama kişiselleştirilmez.
 
 Giriş yaparsanız liderler tablosu **Apple Game Center** (iOS) ya da **Google Play Games** (Android) kullanır. Puanlarınız ile o hizmetteki oyuncu kimliğiniz ve görünen adınız Apple'a ya da Google'a gönderilir ve oradaki ayarlarınıza göre diğer oyunculara gösterilir. Giriş yapmadan da oynayabilirsiniz.
 
-Giriş yaparsanız (iOS'ta Apple Game Center, Android'de Google Play Games) oyun, oyuncuları sıralamak ve sıra ödüllerini verebilmek için ayrıca rastgele bir kimliği ve puanlarınızı **Google Firebase**'de (Cloud Firestore) saklar: günlük bulmaca puanınız, Android'de ayrıca günlük ve haftalık puanınız. Diğer oyuncular sizi bu listede yalnızca "Okçu 4821" gibi üretilmiş bir adla görür; ad, e-posta adresi ya da cihaz kimliği saklanmaz.
+Giriş yaparsanız (iOS'ta Apple Game Center, Android'de Google Play Games) oyun, oyuncuları sıralamak ve sıra ödüllerini verebilmek için ayrıca rastgele bir kimliği ve puanlarınızı **Google Firebase**'de (Cloud Firestore) saklar: günlük bulmaca puanınız, Android'de ayrıca günlük ve haftalık puanınız; ayrıca Game Center / Play Games hesap kimliğinizden türetilen bir anahtarla (tek yönlü özet; kimliğin kendisi saklanmaz) satın alma sayınız (tek bir sayı, ürün ya da ödeme bilgisi değil). Diğer oyuncular sizi bu listede yalnızca "Okçu 4821" gibi üretilmiş bir adla görür; ad, e-posta adresi ya da cihaz kimliği saklanmaz.
 
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
