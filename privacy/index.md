@@ -4,19 +4,19 @@ title: "Owlrow: Privacy Policy"
 
 # Owlrow: Privacy Policy
 
-Last updated: 17 December 2026 · [Türkçe aşağıda](#turkce)
+Last updated: 21 December 2026 · [Türkçe aşağıda](#turkce)
 
 This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for Android and iOS, published by **Mia Games** ("we").
 
 ## What stays on your device
 
-The game stores the following only on your device. We do not receive it and we run no server of our own:
+The game stores the following on your device. Except for what the sections below describe, we do not receive it:
 
 - the player name you type (optional),
 - your progress, scores, lives, rewards, daily puzzle results and streak, and your purchase history (only a count and the purchased items, not payment details; payments are handled by Apple or Google),
 - your settings (sound, vibration, language).
 
-Deleting the game deletes this data.
+Deleting the game deletes the data on your device.
 
 ## Advertising
 
@@ -46,13 +46,19 @@ If you sign in (Apple Game Center on iOS, Google Play Games on Android), the gam
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
 
+## Player record and notifications
+
+So that we can see how many people play and send reminders or news about the game, the game stores a small record in **Google Firebase** (Cloud Firestore): a random identifier, the time you last opened the game, your highest level, the game language, the platform (iOS or Android) and the game version. It does not contain your name, email address or advertising identifier, and other players cannot see it.
+
+If you turn on notifications, the record also contains the notification address that Apple or Google gives your device. We use it only to send you notifications, through Apple Push Notification service or Firebase Cloud Messaging. If you turn notifications off in the game's settings, the address is removed from the record the next time the game connects. To have your record deleted, write to us.
+
 ## Crash reports
 
 If the game crashes, it sends a crash report to **Google Firebase Crashlytics** so that we can fix the problem. The report contains the error and where it happened in the game, the device model, operating system version, app version, free memory and storage, the time, the level being played and the game language, and a random installation identifier. It does not contain your name or advertising identifier. Google: <https://firebase.google.com/support/privacy>
 
 ## Content updates
 
-The game downloads content files from GitHub Pages to get new level shapes and game settings. The requests carry no identifier, cookie or personal data; as with any web request, GitHub sees your IP address. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
+The game downloads content files from GitHub Pages to get new level shapes, images and game settings. The requests carry no identifier, cookie or personal data; as with any web request, GitHub sees your IP address. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
 
 ## What we do not do
 
@@ -80,19 +86,19 @@ Data controller: Ismail ASLAN
 
 # Owlrow: Gizlilik Politikası {#turkce}
 
-Son güncelleme: 17 Aralık 2026
+Son güncelleme: 21 Aralık 2026
 
 Bu politika, **Mia Games** ("biz") tarafından yayınlanan Android ve iOS oyunu **Owlrow: Ok Bulmacası** ("oyun") için geçerlidir.
 
 ## Cihazınızda kalanlar
 
-Oyun aşağıdakileri yalnızca cihazınızda saklar. Bu veriler bize ulaşmaz; kendimize ait bir sunucumuz yoktur:
+Oyun aşağıdakileri cihazınızda saklar. Aşağıdaki bölümlerde anlatılanlar dışında bu veriler bize ulaşmaz:
 
 - yazdığınız oyuncu adı (isteğe bağlı),
 - ilerlemeniz, puanlarınız, canlarınız, ödülleriniz, günlük bulmaca sonuçlarınız, seriniz ve satın alma geçmişiniz (yalnız sayı ve satın alınan ürünler; ödeme bilgisi değil, ödemeyi Apple ya da Google alır),
 - ayarlarınız (ses, titreşim, dil).
 
-Oyunu silmek bu verileri siler.
+Oyunu silmek cihazınızdaki bu verileri siler.
 
 ## Reklamlar
 
@@ -122,13 +128,19 @@ Giriş yaparsanız (iOS'ta Apple Game Center, Android'de Google Play Games) oyun
 - Apple: <https://www.apple.com/legal/privacy/>
 - Google: <https://policies.google.com/privacy>
 
+## Oyuncu kaydı ve bildirimler
+
+Oyunu kaç kişinin oynadığını görebilmek ve oyunla ilgili hatırlatma ya da haber gönderebilmek için oyun, **Google Firebase**'de (Cloud Firestore) küçük bir kayıt saklar: rastgele bir kimlik, oyunu son açtığınız zaman, en yüksek bölümünüz, oyun dili, platform (iOS ya da Android) ve oyun sürümü. Kayıt adınızı, e-posta adresinizi ya da reklam kimliğinizi içermez; diğer oyuncular göremez.
+
+Bildirimleri açarsanız kayıtta Apple'ın ya da Google'ın cihazınıza verdiği bildirim adresi de bulunur. Bu adresi yalnızca size Apple Push Notification service ya da Firebase Cloud Messaging üzerinden bildirim göndermek için kullanırız. Bildirimleri oyunun ayarlarından kapatırsanız adres, oyun internete bir sonraki bağlandığında kayıttan silinir. Kaydınızın silinmesini istiyorsanız bize yazın.
+
 ## Çökme raporları
 
 Oyun çökerse, sorunu düzeltebilmemiz için **Google Firebase Crashlytics**'e bir çökme raporu gönderir. Raporda hata ve oyunda nerede olduğu, cihaz modeli, işletim sistemi sürümü, uygulama sürümü, boş bellek ve depolama alanı, zaman, oynanan bölüm ve oyun dili ile rastgele bir kurulum kimliği bulunur. Adınızı ya da reklam kimliğinizi içermez. Google: <https://firebase.google.com/support/privacy>
 
 ## İçerik güncellemeleri
 
-Oyun, yeni bölüm şekillerini ve oyun ayarlarını almak için GitHub Pages üzerindeki içerik dosyalarını indirir. İstekler kimlik, çerez ya da kişisel veri taşımaz; her web isteğinde olduğu gibi GitHub IP adresinizi görür. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
+Oyun, yeni bölüm şekillerini, görselleri ve oyun ayarlarını almak için GitHub Pages üzerindeki içerik dosyalarını indirir. İstekler kimlik, çerez ya da kişisel veri taşımaz; her web isteğinde olduğu gibi GitHub IP adresinizi görür. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
 
 ## Yapmadıklarımız
 
