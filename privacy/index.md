@@ -16,7 +16,7 @@ The game stores the following on your device. Except for what the sections below
 - your progress, scores, lives, rewards, daily puzzle results and streak, and your purchase history (only a count and the purchased items, not payment details; payments are handled by Apple or Google),
 - your settings (sound, vibration, language).
 
-Deleting the game deletes the data on your device.
+Deleting the game deletes the data on your device. The data on our server is then deleted automatically; see [How long we keep data](#how-long-we-keep-data).
 
 ## Advertising
 
@@ -50,7 +50,16 @@ If you sign in (Apple Game Center on iOS, Google Play Games on Android), the gam
 
 So that we can see how many people play and send reminders or news about the game, the game stores a small record in **Google Firebase** (Cloud Firestore): a random identifier, the time you last opened the game, your highest level, the game language, the platform (iOS or Android) and the game version. It does not contain your name, email address or advertising identifier, and other players cannot see it.
 
-If you turn on notifications, the record also contains the notification address that Apple or Google gives your device. We use it only to send you notifications, through Apple Push Notification service or Firebase Cloud Messaging. If you turn notifications off in the game's settings, the address is removed from the record the next time the game connects. To have your record deleted, write to us.
+If you turn on notifications, the record also contains the notification address that Apple or Google gives your device. We use it only to send you notifications, through Apple Push Notification service or Firebase Cloud Messaging. If you turn notifications off in the game's settings, the address is removed from the record the next time the game connects. The record is deleted automatically when you stop playing; see the next section.
+
+## How long we keep data
+
+- **On your device:** deleted as soon as you delete the game.
+- **Player record and notification address:** if the game is not opened for 30 days, for example because you deleted it, they are deleted from our server within the following 30 days, together with the random identifier.
+- **Scores in Google Firebase:** deleted within 60 days after the day or week they belong to.
+- **Number of purchases** (only if you sign in to Game Center / Play Games): kept so that your purchase gift is not lost when you change devices or reinstall the game.
+
+Data held by Apple and Google (Game Center, Play Games, advertising, crash reports) is kept under their own policies.
 
 ## Crash reports
 
@@ -98,7 +107,7 @@ Oyun aşağıdakileri cihazınızda saklar. Aşağıdaki bölümlerde anlatılan
 - ilerlemeniz, puanlarınız, canlarınız, ödülleriniz, günlük bulmaca sonuçlarınız, seriniz ve satın alma geçmişiniz (yalnız sayı ve satın alınan ürünler; ödeme bilgisi değil, ödemeyi Apple ya da Google alır),
 - ayarlarınız (ses, titreşim, dil).
 
-Oyunu silmek cihazınızdaki bu verileri siler.
+Oyunu sildiğinizde cihazınızdaki bu veriler silinir. Sunucumuzdaki verileriniz de ardından kendiliğinden silinir; bkz. [Verileri ne kadar saklıyoruz](#saklama).
 
 ## Reklamlar
 
@@ -132,7 +141,16 @@ Giriş yaparsanız (iOS'ta Apple Game Center, Android'de Google Play Games) oyun
 
 Oyunu kaç kişinin oynadığını görebilmek ve oyunla ilgili hatırlatma ya da haber gönderebilmek için oyun, **Google Firebase**'de (Cloud Firestore) küçük bir kayıt saklar: rastgele bir kimlik, oyunu son açtığınız zaman, en yüksek bölümünüz, oyun dili, platform (iOS ya da Android) ve oyun sürümü. Kayıt adınızı, e-posta adresinizi ya da reklam kimliğinizi içermez; diğer oyuncular göremez.
 
-Bildirimleri açarsanız kayıtta Apple'ın ya da Google'ın cihazınıza verdiği bildirim adresi de bulunur. Bu adresi yalnızca size Apple Push Notification service ya da Firebase Cloud Messaging üzerinden bildirim göndermek için kullanırız. Bildirimleri oyunun ayarlarından kapatırsanız adres, oyun internete bir sonraki bağlandığında kayıttan silinir. Kaydınızın silinmesini istiyorsanız bize yazın.
+Bildirimleri açarsanız kayıtta Apple'ın ya da Google'ın cihazınıza verdiği bildirim adresi de bulunur. Bu adresi yalnızca size Apple Push Notification service ya da Firebase Cloud Messaging üzerinden bildirim göndermek için kullanırız. Bildirimleri oyunun ayarlarından kapatırsanız adres, oyun internete bir sonraki bağlandığında kayıttan silinir. Oyunu bıraktığınızda kayıt kendiliğinden silinir; bkz. sonraki bölüm.
+
+## Verileri ne kadar saklıyoruz {#saklama}
+
+- **Cihazınızdaki veriler:** oyunu sildiğiniz anda silinir.
+- **Oyuncu kaydı ve bildirim adresi:** oyun 30 gün boyunca açılmazsa, örneğin oyunu sildiyseniz, izleyen 30 gün içinde rastgele kimlikle birlikte sunucumuzdan silinir.
+- **Google Firebase'deki puanlar:** ait oldukları gün ya da haftadan sonraki 60 gün içinde silinir.
+- **Satın alma sayısı** (yalnız Game Center / Play Games'e giriş yaptıysanız): cihaz değiştirdiğinizde ya da oyunu yeniden kurduğunuzda satın alma hediyeniz kaybolmasın diye saklanır.
+
+Apple ve Google'da tutulan veriler (Game Center, Play Games, reklam, çökme raporları) onların kendi politikalarına göre saklanır.
 
 ## Çökme raporları
 
