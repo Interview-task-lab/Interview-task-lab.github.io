@@ -4,7 +4,7 @@ title: "Owlrow: Privacy Policy"
 
 # Owlrow: Privacy Policy
 
-Last updated: 23 December 2026 · [Türkçe aşağıda](#turkce)
+Last updated: 24 December 2026 · [Türkçe aşağıda](#turkce)
 
 This policy covers the mobile game **Owlrow: Arrow Puzzle** ("the game") for Android and iOS, published by **Mia Games** ("we").
 
@@ -65,6 +65,10 @@ Data held by Apple and Google (Game Center, Play Games, advertising, crash repor
 
 If the game crashes, it sends a crash report to **Google Firebase Crashlytics** so that we can fix the problem. The report contains the error and where it happened in the game, the device model, operating system version, app version, free memory and storage, the time, the level being played and the game language, and a random installation identifier. It does not contain your name or advertising identifier. Google: <https://firebase.google.com/support/privacy>
 
+## Analytics
+
+From version 1.0.1, the game sends usage events to **Google Analytics for Firebase** so that we can see how the game is played and improve it: when a level is started, completed or failed (level number, time, number of crashes), when the tutorial or a daily puzzle is finished, when a hint, radar or bomb is used, when a rewarded ad is completed, and when the shop is opened or a purchase is delivered (which item, not the amount you paid). Google also records which ad or store page led to the installation, the revenue from ads shown and purchases made, your device model, operating system, app version, language and approximate country. Events are tied to a random app installation identifier and, where you have allowed it, your device's advertising identifier. They do not contain your name, nickname, e-mail address or game account identifier. We use these figures to measure the game and our own advertising campaigns; we do not sell them. Google keeps event data for up to 14 months. In the European Economic Area, the United Kingdom and Switzerland, your choices in the consent message apply to analytics as well. Google: <https://firebase.google.com/support/privacy>
+
 ## Content updates
 
 The game downloads content files from GitHub Pages to get new level shapes, images and game settings. The requests carry no identifier, cookie or personal data; as with any web request, GitHub sees your IP address. GitHub: <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>
@@ -95,7 +99,7 @@ Data controller: Ismail ASLAN
 
 # Owlrow: Gizlilik Politikası {#turkce}
 
-Son güncelleme: 23 Aralık 2026
+Son güncelleme: 24 Aralık 2026
 
 Bu politika, **Mia Games** ("biz") tarafından yayınlanan Android ve iOS oyunu **Owlrow: Ok Bulmacası** ("oyun") için geçerlidir.
 
@@ -155,6 +159,10 @@ Apple ve Google'da tutulan veriler (Game Center, Play Games, reklam, çökme rap
 ## Çökme raporları
 
 Oyun çökerse, sorunu düzeltebilmemiz için **Google Firebase Crashlytics**'e bir çökme raporu gönderir. Raporda hata ve oyunda nerede olduğu, cihaz modeli, işletim sistemi sürümü, uygulama sürümü, boş bellek ve depolama alanı, zaman, oynanan bölüm ve oyun dili ile rastgele bir kurulum kimliği bulunur. Adınızı ya da reklam kimliğinizi içermez. Google: <https://firebase.google.com/support/privacy>
+
+## Analitik
+
+Sürüm 1.0.1'den itibaren oyun, nasıl oynandığını görüp oyunu geliştirebilmemiz için **Google Analytics for Firebase**'e kullanım olayları gönderir: bir bölümün başlaması, bitmesi ya da kaybedilmesi (bölüm numarası, süre, çarpma sayısı), öğreticinin ya da günlük bulmacanın bitmesi, ipucu, radar ya da bomba kullanımı, ödüllü reklamın tamamlanması, mağazanın açılması ve bir satın almanın teslim edilmesi (hangi ürün; ödediğiniz tutar değil). Google ayrıca kurulumun hangi reklamdan ya da mağaza sayfasından geldiğini, gösterilen reklamların ve yapılan satın almaların gelirini, cihaz modelinizi, işletim sisteminizi, uygulama sürümünü, dili ve yaklaşık ülkenizi kaydeder. Olaylar rastgele bir kurulum kimliğine ve izin verdiyseniz cihazınızın reklam kimliğine bağlanır. Adınızı, takma adınızı, e-posta adresinizi ya da oyun hesabı kimliğinizi içermez. Bu sayıları oyunu ve kendi reklam kampanyalarımızı ölçmek için kullanırız; satmayız. Google olay verilerini en çok 14 ay saklar. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de, rıza iletisindeki tercihleriniz analitik için de geçerlidir. Google: <https://firebase.google.com/support/privacy>
 
 ## İçerik güncellemeleri
 
